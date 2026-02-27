@@ -1,0 +1,31 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  font-family: -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-size: 14px;
+  color: #333;
+  background: #f5f5f5;
+  /* 最大宽度模拟手机 */
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+body {
+  /* 桌面端显示边框模拟手机壳 */
+  box-shadow: 0 0 40px rgba(0,0,0,0.12);
+  min-height: 100vh;
+  background: #f5f5f5;
+  position: relative;
+  overflow-x: hidden;
+}
+
+img { display: block; }
+
+button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+input, textarea { font-family: inherit; outline: none; border: none; background: none; }
+
+a { text-decoration: none; color: inherit; }
+
+::-webkit-scrollbar { display: none; }
